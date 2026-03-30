@@ -1,0 +1,13 @@
+[09:00] Ana (Product Manager): Hola equipo, buenos días. Bienvenidos a nuestra sesión de Sprint Planning. El objetivo central de este sprint es lanzar la feature de autenticación con Google y Apple en nuestra app móvil. Roberto, ¿cómo estamos con el backend?
+[09:02] Roberto (Backend Dev): Hola a todos. He estado revisando la documentación de Apple y es un poco más restrictiva de lo que pensaba. Tuvimos un bloqueo con los certificados SSL, pero ya lo resolví ayer. Necesito actualizar el esquema de la base de datos hoy para soportar los nuevos tokens.
+[09:05] Sofia (Frontend Dev): Buenísimo. Roberto, ¿para cuándo crees que tendré los endpoints listos? Necesito empezar a conectar las pantallas de login y el Product Owner me está pidiendo ver un avance este viernes.
+[09:06] Roberto (Backend Dev): Te los tengo listos mañana, martes, antes del mediodía. Lo prometo.
+[09:07] Ana (Product Manager): Excelente. Sofía, ¿tú crees que con eso llegas a terminar la UI para el miércoles al final del día?
+[09:08] Sofia (Frontend Dev): Sí, sin problema. Si Roberto me entrega la API mañana, yo termino el desarrollo de las pantallas de Login y Sign Up para el miércoles a las 6 PM.
+[09:09] David (QA Engineer): Yo tengo un punto que levantar, equipo. En el último sprint me pasaron los tickets a prueba muy sobre la hora y, para colmo, sin documentación en los Pull Requests. Eso me hizo perder dos días intentando entender qué habían hecho. Fue bastante frustrante la verdad.
+[09:12] Ana (Product Manager): Tienes toda la razón, David. Fallamos en ese proceso y entiendo completamente tu frustración. No podemos repetir eso. Por tanto, tomo la decisión ahora mismo de que es obligatorio usar el nuevo Pull Request Template; cualquier PR que no tenga las instrucciones de prueba documentadas será rechazado automáticamente.
+[09:14] Roberto (Backend Dev): Estoy de acuerdo. Fue mi error la vez pasada, me disculpo con David. Usaremos el template.
+[09:15] David (QA Engineer): Gracias. Con esa regla clara, yo puedo comprometerme a terminar todos los casos de prueba de QA para la autenticación a más tardar este jueves al mediodía.
+[09:16] Ana (Product Manager): Buenísimo. Creo que tenemos un plan claro. Entonces los entregables quedan así: Roberto actualiza la BD hoy y entrega APIs mañana martes; Sofía termina la UI el miércoles; David finaliza Casos de QA este jueves. Todo trabajando bajo el nuevo PR Template obligatorio. ¿Alguien tiene alguna duda adicional?
+[09:18] Equipo: No, todo claro.
+[09:19] Ana (Product Manager): Perfecto, damos por terminada la planning. ¡Mucho éxito en el sprint!
